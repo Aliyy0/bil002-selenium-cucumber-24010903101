@@ -1,4 +1,4 @@
-﻿package tr.edu.sakarya.bil002.bdd;
+package tr.edu.sakarya.bil002.bdd;
 
 import static io.cucumber.junit.platform.engine.Constants.GLUE_PROPERTY_NAME;
 
@@ -13,4 +13,3 @@ import org.junit.platform.suite.api.Suite;
 @ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "tr.edu.sakarya.bil002.bdd")
 public class CucumberTestRunner {
 }
-
